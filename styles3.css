@@ -1,0 +1,16 @@
+.container {
+    display: flex;            
+    flex-direction: column;     
+    justify-content: center;    
+    align-items: center;       
+    height: 200px;            
+    background-color: lightcoral;  
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+h1, p {
+    margin: 5px 0;              
+}
